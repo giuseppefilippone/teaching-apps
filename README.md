@@ -3,7 +3,7 @@
 Support and privacy pages of the "Learn" series of iPhone and iPad apps for university mathematics and computer
 science courses, published with GitHub Pages at https://giuseppefilippone.github.io/teaching-apps/.
 
-| App | Support page |
+| App | Support and privacy page |
 |---|---|
 | Learn Logic | https://giuseppefilippone.github.io/teaching-apps/logic/ |
 | Learn Number Theory | https://giuseppefilippone.github.io/teaching-apps/number-theory/ |
@@ -15,6 +15,7 @@ science courses, published with GitHub Pages at https://giuseppefilippone.github
 | Learn Computability | https://giuseppefilippone.github.io/teaching-apps/computability/ |
 | Learn Linear Algebra | https://giuseppefilippone.github.io/teaching-apps/linear-algebra/ |
 
-Privacy Policy (the same for every app): https://giuseppefilippone.github.io/teaching-apps/privacy/
+Each app page holds the support contact and the privacy policy of its app (use it as both the support URL and the
+privacy policy URL in App Store Connect). The same policy for all the apps: https://giuseppefilippone.github.io/teaching-apps/privacy/
 
 Contact: fuzzy.vaspu@gmail.com
